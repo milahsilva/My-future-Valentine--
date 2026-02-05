@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="card">
+      <div class="heart">♥</div>
+      <h1>Happy Valentine’s Day</h1>
+      <h2>For the one who makes my heart glow</h2>
+      <p>
+        Every day with you feels like a soft
+        <span class="highlight">pastel sunrise</span>—calm, warm, and full of
+        quiet magic.
+      </p>
+      <p>
+        I made this little page just for you, so you can click through my heart
+        and see how deeply I care.
+      </p>
+      <div>
+        <button class="btn" onclick="showMessage(1)">First secret</button>
+        <button class="btn" onclick="showMessage(2)">Second secret</button>
+        <button class="btn btn-secondary" onclick="showMessage(3)">
+          Final surprise
+        </button>
+      </div>
+      <div id="message-1" class="message-box hidden">
+        I fall for you in the quiet moments—when you smile at me for no reason,
+        when we say nothing and it still feels like everything.
+      </div>
+      <div id="message-2" class="message-box hidden">
+        You are my safe place, my favorite laugh, my softest thought at the end
+        of the day and the first warmth in the morning.
+      </div>
+      <div id="message-3" class="message-box hidden">
+        If I could choose again, in every universe, in every lifetime, I would
+        still choose <span class="highlight">you</span>. Today, tomorrow, and
+        always.
+      </div>
+      <div class="signature">
+        With all my love,<br />
+        Your Valentine 💌
+      </div>
+      <div class="tiny-note">
+        P.S. Every click is a little piece of my heart I’m giving to you.
+      </div>
+    </div>
+    <script>
+      function showMessage(number) {
+        const boxes = document.querySelectorAll(".message-box");
+        boxes.forEach((box, index) => {
+          if (index === number - 1) {
+            box.classList.remove("hidden");
+          } else {
+            box.classList.add("hidden");
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
